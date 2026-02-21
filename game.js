@@ -8,7 +8,7 @@ class GameScene extends Phaser.Scene {
   preload() {
     this.load.image('cave', 'https://content.codecademy.com/courses/learn-phaser/Cave%20Crisis/cave_background.png');
     this.load.image('platform', 'https://content.codecademy.com/courses/learn-phaser/Cave%20Crisis/platform.png');
-    this.load.spritesheet('codey', 'https://content.codecademy.com/courses/learn-phaser/Cave%20Crisis/codey_sprite.png', { frameWidth: 72, frameHeight: 90 });
+    this.load.spritesheet('codey', 'assets/codey_sprite-2.png', { frameWidth: 72, frameHeight: 90 });
   }
 
   create() {
